@@ -1,0 +1,7 @@
+﻿interface:
+  display_name: "Agnes Image Generation"
+  short_description: "Generate and edit images with agnes-image-2.1-flash"
+  icon_small: "./assets/small-400px.png"
+  icon_large: "./assets/large-logo.svg"
+  brand_color: "#8B5CF6"
+  default_prompt: "Use $agnes-image to generate an image from a text description using agnes-image-2.1-flash."
